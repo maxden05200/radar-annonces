@@ -1,0 +1,30 @@
+# === Configuration du radar d'annonces ===
+
+# Ton domicile (a remplir !). Trouve lat/lng sur https://www.latlong.net
+home:
+  city: "Embrun"
+  zipcode: "05200"
+  lat: 44.5667
+  lng: 6.4958
+  radius_km: 300
+
+price:
+  min: 100
+  max: 1500
+
+# Categories Leboncoin : 2 = Voitures, 3 = Motos
+categories:
+  - { id: "2", name: "Voiture", lifespan_km: 300000 }
+  - { id: "3", name: "Moto", lifespan_km: 100000 }
+
+# Nombre de pages (35 annonces/page) a lire par categorie
+max_pages: 6
+
+# Nombre d'annonces affichees dans le tableau de bord
+top_n: 100
+
+# Annonces sans kilometrage : gardees en fin de liste ?
+keep_without_km: false
+
+# Sous ce kilometrage, l'annonce est suspecte (compteur trafique, erreur...)
+suspicious_km_below: 3000
